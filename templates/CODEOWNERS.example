@@ -1,0 +1,12 @@
+# CODEOWNERS — wajib review manusia
+# Ganti dengan handle GitHub pemilik.
+*                       @operator
+/.github/               @operator
+/AGENTS.md              @operator
+/CLAUDE.md              @operator
+/docs/adr/              @operator
+/docs/05-keamanan.md    @operator
+/infra/                 @operator
+**/auth/**              @operator
+**/migrations/**        @operator
+deps-allowlist.json     @operator
