@@ -19,6 +19,8 @@ Tujuannya satu: **kode yang bersih, aman, dan dapat divertifikasi walau ditulis 
 | `docs/08-komunikasi-antar-agent.md` | Protokol pesan lintas agent/instance |
 | `docs/09-rilis-dan-ota.md` | Rilis, penandatanganan, staged rollout, rollback |
 | `docs/10-glosarium.md` | Istilah |
+| `docs/11-adopsi.md` | Checklist adopsi ke repo aplikasi |
+| `docs/12-permukaan-dan-adapter.md` | Cara tiap produk/permukaan memuat aturan ini |
 | `templates/` | Templat PR, ADR, brief, verdict, dan `AGENTS.md` untuk repo aplikasi |
 | `.github/` | Templat PR + contoh CODEOWNERS |
 
