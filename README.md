@@ -21,6 +21,7 @@ Tujuannya satu: **kode yang bersih, aman, dan dapat divertifikasi walau ditulis 
 | `docs/10-glosarium.md` | Istilah |
 | `docs/11-adopsi.md` | Checklist adopsi ke repo aplikasi |
 | `docs/12-permukaan-dan-adapter.md` | Cara tiap produk/permukaan memuat aturan ini |
+| `docs/13-review-eksternal.md` | Bot review eksternal + siapa yang mengadjust komentar sebelum merge |
 | `templates/` | Templat PR, ADR, brief, verdict, dan `AGENTS.md` untuk repo aplikasi |
 | `.github/` | Templat PR + contoh CODEOWNERS |
 

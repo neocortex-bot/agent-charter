@@ -12,6 +12,7 @@ REQUIRED = [
     "docs/07-arsitektur-anti-spaghetti.md", "docs/08-komunikasi-antar-agent.md",
     "docs/09-rilis-dan-ota.md", "docs/10-glosarium.md", "docs/11-adopsi.md",
     "docs/12-permukaan-dan-adapter.md",
+    "docs/13-review-eksternal.md",
 ]
 SECRET_PATTERNS = [
     re.compile(r"sk-[A-Za-z0-9]{20,}"),
